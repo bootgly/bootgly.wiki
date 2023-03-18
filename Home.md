@@ -2,7 +2,7 @@
 
 Bootgly is a highly object-oriented PHP framework designed for building Web and CLI Apps and APIs.
 
-It is the first framework to use an **interface-oriented** code in its organizational structure!
+It is the first framework to use an **interface-oriented** code in its organizational structure, and also introduce some uncommon or previously unseen code design patterns!
 
 Focused on performance, versatility, and easy-to-understand code APIs, Bootgly makes it easy to extend and customize your codebase.
 
