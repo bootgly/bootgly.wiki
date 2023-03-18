@@ -1,4 +1,4 @@
-# Benchmark Bootgly HTTP Server (CLI)
+# Benchmark Bootgly HTTP Server
 
 ## Test suggestion in localhost with 512 connections
 
