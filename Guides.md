@@ -1,3 +1,5 @@
+# Benchmark Bootgly HTTP Server (CLI)
+
 ## Test suggestion in localhost with 512 connections
 
 ### *If the machine has 24 CPU cores:*
